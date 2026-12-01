@@ -16,7 +16,7 @@ export function achievementsPage() {
       <p class="lead">${t.passed ? `Ты прошёл ${t.passed} ${plural(t.passed, 'урок', 'урока', 'уроков')} и собрал ${t.stars} ${plural(t.stars, 'звезду', 'звезды', 'звёзд')}. Так держать!` : 'Здесь будут твои звёзды и значки. Пройди первый урок!'}</p>
       ${!name ? `<form class="field-row" id="nameForm2"><input id="childName2" maxlength="24" placeholder="Как тебя зовут?" aria-label="Имя"><button class="btn small" type="submit">Сохранить</button></form>` : ''}
     </div>
-    ${umka({ pose: t.passed ? 'cheer' : 'wave', mood: t.passed ? 'happy' : 'smile', size: 170 })}
+    ${umka({ kind: t.passed ? 'thumbs' : 'wink', size: 180 })}
   </section>
 
   <section class="wrap stats3">

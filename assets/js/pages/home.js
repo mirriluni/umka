@@ -28,7 +28,7 @@ export function homePage() {
       </div>
       <div class="hero-umka">
         <div class="bubble">${name ? `Рад тебя видеть, ${esc(name)}!` : 'Привет! Я Умка.'}<small>${esc(tip)}</small></div>
-        ${umka({ pose: 'wave', mood: 'smile', size: 260, cls: 'bob' })}
+        ${umka({ kind: 'thumbs', size: 270, cls: 'bob' })}
       </div>
     </div>
     <div class="wrap room-chips">
@@ -72,7 +72,7 @@ export function homePage() {
         const p = store.roomProgress(r.id);
         const list = lessonsOf(r.id);
         return `<a class="card room-card" href="#/lessons/${r.id}">
-          <span class="room-img" style="background-image:url(${r.img})"><span class="tag light">${r.icon} ${r.title}</span><span class="tag dark">${p.done} из ${p.total}</span></span>
+          <span class="room-img" style="background-image:url(${r.img})"><span class="tag light">${r.icon} ${r.title}</span><span class="tag dark">${p.done} из ${p.total}</span><span class="room-umka">${umka({ room: r.id, size: 120 })}</span></span>
           <span class="bar"><i style="width:${(p.done / p.total) * 100}%"></i></span>
           <span class="room-body"><span class="muted">${esc(r.about)}</span><span class="mini-list">${list.map((l) => `<span>${l.icon} ${esc(l.title)}</span>`).join('')}</span></span>
         </a>`;
@@ -87,7 +87,7 @@ export function homePage() {
         <p>В каждом уроке есть правила «можно» и «нельзя». Там, где опасно, Умка ставит знак <span class="adult-mark">🙋 позови взрослого</span>. Острые ножи, духовка, кипяток и ремонт техники — всегда только вместе со взрослым.</p>
         <div class="rule-pair"><div class="can">✓ <b>Можно</b> брать сковородку прихваткой</div><div class="cant">✕ <b>Нельзя</b> трогать розетку мокрыми руками</div></div>
       </div>
-      ${umka({ pose: 'point', mood: 'smile', size: 200 })}
+      ${umka({ kind: 'mechanic', size: 230 })}
     </div>
   </section>
 

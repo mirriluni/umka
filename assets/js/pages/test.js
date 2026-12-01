@@ -19,7 +19,7 @@ export function testPage(id) {
       <div class="card test-card" id="qBox" aria-live="polite"></div>
       <aside class="lesson-umka">
         <div class="bubble" id="uBubble">Проверим, что ты запомнил? Не бойся ошибиться, я подскажу!</div>
-        <div id="uPic">${umka({ pose: 'wave', mood: 'smile', size: 220 })}</div>
+        <div id="uPic">${umka({ room: l.room, size: 240 })}</div>
       </aside>
     </div>
   </section>`;
@@ -39,7 +39,7 @@ export function testPage(id) {
 
       const say = (text, pose, mood, anim) => {
         bubble.innerHTML = text;
-        pic.innerHTML = umka({ pose, mood, size: 220, cls: anim || '' });
+        pic.innerHTML = umka({ room: l.room, mood: mood === 'smile' ? '' : mood, size: 240, cls: anim || '' });
       };
 
       const head = () => {

@@ -87,7 +87,7 @@ export function lessonPage(id, step) {
       <div class="card lesson-card-main">${body}</div>
       <aside class="lesson-umka" aria-label="Подсказка Умки">
         <div class="bubble">${bubble}</div>
-        ${umka({ pose, mood, size: 220, cls: step === 0 ? 'bob' : '' })}
+        ${umka({ room: l.room, mood: mood === 'wow' ? 'wow' : '', size: 240, cls: step === 0 ? 'bob' : '' })}
       </aside>
     </div>
   </section>`;

@@ -28,7 +28,7 @@ export function resultPage(id) {
   <section class="wrap result-wrap">
     <div class="card result-card">
       <div class="result-top">
-        ${umka({ pose: passed ? 'cheer' : 'idle', mood: passed ? 'happy' : 'sad', size: 150, cls: passed ? 'jump' : '' })}
+        ${umka({ mood: passed ? 'happy' : 'sad', size: 170, cls: passed ? 'jump' : '' })}
         ${badges.map((b) => `<div class="medal" title="${esc(b.title)}"><span>${b.icon}</span></div>`).join('')}
       </div>
       <h1>${title}</h1>

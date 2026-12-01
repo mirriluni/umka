@@ -18,7 +18,7 @@ export function aboutPage() {
       <h1>«В гостях у Умки»</h1>
       <p class="lead">Онлайн-уроки для жизни: учим детей 6–10 лет помогать дома, готовить простую еду и обращаться с техникой. Пошагово, в игре и с правилами безопасности.</p>
     </div>
-    ${umka({ pose: 'wave', mood: 'smile', size: 170 })}
+    ${umka({ kind: 'chef', size: 190 })}
   </section>
 
   <section class="wrap block about-grid">

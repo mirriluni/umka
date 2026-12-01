@@ -43,7 +43,7 @@ export function catalogPage(roomId) {
   ${rooms.map((r) => {
     const p = store.roomProgress(r.id);
     return `<section class="wrap room-section">
-      <div class="room-banner" style="background-image:url(${r.img})">
+      <div class="room-banner" style="background-image:url(${r.img})"><span class="banner-umka">${umka({ room: r.id, size: 140 })}</span>
         <div class="room-banner-in">
           <h2>${r.icon} ${r.title}</h2>
           <p>${esc(r.about)}</p>
@@ -57,7 +57,7 @@ export function catalogPage(roomId) {
 
   <section class="wrap block">
     <div class="card tip-card">
-      ${umka({ pose: 'point', mood: 'smile', size: 120 })}
+      ${umka({ kind: 'wink', size: 110 })}
       <div><b>Совет дня от Умки</b><p>${esc(tip)}</p></div>
     </div>
   </section>`;
